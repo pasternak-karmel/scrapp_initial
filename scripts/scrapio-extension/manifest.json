@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_icon": "/img/logo-dark-128.png",
+      "default_popup": "/pages/popup/index.html"
+   },
+   "background": {
+      "service_worker": "js/background.js"
+   },
+   "content_scripts": [ {
+      "css": [ "css/styles.css", "css/fonts.css" ],
+      "js": [ "js/content.js" ],
+      "matches": [ "https://maps.google.com/*", "https://*.google.com/maps/*", "https://*.google.com/maps?*", "https://maps.google.fr/*", "https://*.google.fr/maps/*", "https://*.google.fr/maps?*" ],
+      "run_at": "document_start"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_manifest_description__",
+   "host_permissions": [ "https://scrap.io/*" ],
+   "icons": {
+      "128": "/img/logo-dark-128.png",
+      "512": "/img/logo-dark-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoQx6YzrY0jzLpbxfb6cj6pUk/Sj7ozP5OiFttNWQF0Bm2SWv7X1FHHgdzlPfe8yiR5TpWZ9Bd3dHBiTB/Rzd9O6AxmZgxhn61mtBQEJOHb+KPD1zuRSDv8STB3wVcK9ryNIy/E96JeZC2sj7M/iY8i8tKH4NOQyM/iXzIyfI/avzKNhN3RUBsLrjglwx3ChCYVvKSP1cpkEgLXFj1eIGGJYayTKjo759p8JDw+cMBSwpedjJXv124afIZzcaSf4GUuxWior4TI+wivkl6/EeHbgoYhNRKCTUDtdwr3GCVC7HF3D2rCSp7xFxm23wBkUrmA6h3VOK/T0MH9pLxOUkVQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_manifest_name__",
+   "permissions": [ "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.7",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*/*" ],
+      "resources": [ "fonts/*", "js/*", "img/*" ]
+   } ]
+}

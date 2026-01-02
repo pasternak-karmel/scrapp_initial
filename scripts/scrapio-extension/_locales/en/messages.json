@@ -1,0 +1,50 @@
+{
+   "manifest_description": {
+      "message": "Scrap.io Maps Connect adds business emails and social networks to Google Maps, and allows you to contact them in one click."
+   },
+   "manifest_name": {
+      "message": "Emails on Google Maps for free - Scrap.io Maps Connect"
+   },
+   "phrase_contact_page_amount": {
+      "message": "contact page$1"
+   },
+   "phrase_enabled": {
+      "message": "Enabled"
+   },
+   "phrase_facebook_url_amount": {
+      "message": "facebook url$1"
+   },
+   "phrase_instagram_url_amount": {
+      "message": "instagram url$1"
+   },
+   "phrase_lets_go": {
+      "message": "Let's go"
+   },
+   "phrase_linkedin_url_amount": {
+      "message": "linkedin url$1"
+   },
+   "phrase_phone": {
+      "message": "phone"
+   },
+   "phrase_twitter_url_amount": {
+      "message": "twitter url$1"
+   },
+   "phrase_youtube_url_amount": {
+      "message": "youtube url$1"
+   },
+   "popup_blackfriday": {
+      "message": "-50% on all our annual plans for black friday, click here to check this out!"
+   },
+   "popup_blackfriday_link": {
+      "message": "https://scrap.io/pricing"
+   },
+   "popup_native_button_link": {
+      "message": "https://www.google.com/maps/search/restaurant+new+york"
+   },
+   "popup_native_sub": {
+      "message": "Scrap.io Maps Connect adds business emails and social networks to Google Maps, and allows you to contact them in one click."
+   },
+   "popup_native_title": {
+      "message": "Scrap.io Maps Connect"
+   }
+}

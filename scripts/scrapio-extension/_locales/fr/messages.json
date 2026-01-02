@@ -1,0 +1,50 @@
+{
+   "manifest_description": {
+      "message": "Scrap.io Maps Connect ajoute les emails professionnels et les réseaux sociaux à Google Maps, et vous permet de les contacter en un clic."
+   },
+   "manifest_name": {
+      "message": "Emails sur Google Maps gratuitement - Scrap.io Maps Connect"
+   },
+   "phrase_contact_page_amount": {
+      "message": "page$1 de contact"
+   },
+   "phrase_enabled": {
+      "message": "Activer"
+   },
+   "phrase_facebook_url_amount": {
+      "message": "url$1 facebook"
+   },
+   "phrase_instagram_url_amount": {
+      "message": "url$1 instagram"
+   },
+   "phrase_lets_go": {
+      "message": "C'est parti"
+   },
+   "phrase_linkedin_url_amount": {
+      "message": "url$1 linkedin"
+   },
+   "phrase_phone": {
+      "message": "téléphone"
+   },
+   "phrase_twitter_url_amount": {
+      "message": "url$1 twitter"
+   },
+   "phrase_youtube_url_amount": {
+      "message": "url$1 youtube"
+   },
+   "popup_blackfriday": {
+      "message": "-50% sur tous nos plans annuels pour le black friday, cliquez-ici pour en savoir plus !"
+   },
+   "popup_blackfriday_link": {
+      "message": "https://scrap.io/fr/pricing"
+   },
+   "popup_native_button_link": {
+      "message": "https://www.google.fr/maps/search/restaurant+paris"
+   },
+   "popup_native_sub": {
+      "message": "Scrap.io Maps Connect ajoute les emails professionnels et les réseaux sociaux à Google Maps, et vous permet de les contacter en un clic."
+   },
+   "popup_native_title": {
+      "message": "Scrap.io Maps Connect"
+   }
+}

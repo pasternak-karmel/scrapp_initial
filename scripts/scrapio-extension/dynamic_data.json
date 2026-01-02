@@ -1,0 +1,9 @@
+{
+  "selectors": {
+    "cards_feed": "[role='feed']",
+    "card_place": "[href^=\"https://www.google.com/maps/place\"],[href^=\"https://www.google.fr/maps/place\"]",
+    "card_main": "[role='main'] [jsaction*='.heroHeaderImage']",
+    "card_main_keydown_panel": "[jsaction^='keydown:pane']",
+    "card_main_main_wrap": "[role='main']"
+  }
+}
